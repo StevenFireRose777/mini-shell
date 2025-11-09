@@ -1,0 +1,1 @@
+This is a mini CLI project I did in C.
