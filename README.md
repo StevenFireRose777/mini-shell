@@ -1,1 +1,1 @@
-This is a mini CLI project I did in C.
+This is a mini CLI project I did in C. Nothing too special, just wanted to improve my C skills.
